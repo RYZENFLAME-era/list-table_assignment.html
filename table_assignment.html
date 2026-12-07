@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: fit-content;
+            margin: 20px auto;
+        }
+        h2, h3 {
+            text-align: center;
+            margin: 8px 0;
+        }
+        table {
+            border-collapse: separate;
+            border-spacing: 3px;
+            background-color: #d9c4b1;
+            border: 2px solid #8a735f;
+            margin: 15px auto;
+        }
+        th, td {
+            padding: 6px 10px;
+            text-align: center;
+            font-size: 13px;
+            border: 1px solid #8a735f;
+        }
+        th {
+            background-color: #f3d2b3;
+            color: #000000;
+            font-weight: bold;
+        }
+        /* Row & Cell Colors */
+        .day {
+            background-color: #0044cc;
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .blue {
+            background-color: #0044cc;
+            color: #ffffff;
+        }
+        .red {
+            background-color: #ff1a1a;
+            color: #ffffff;
+        }
+        .brown {
+            background-color: #a63a1e;
+            color: #ffffff;
+        }
+        .purple {
+            background-color: #6600cc;
+            color: #ffffff;
+        }
+        .lunch {
+            background-color: #33ffd6;
+            color: #000000;
+        }
+        /* Course Legend */
+        .legend {
+            list-style-type: none;
+            padding-left: 25px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Computer University</h2>
+    <h3>Time Table for First Year Students</h3>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>8:00-8:45</th>
+            <th>8:45-9:30</th>
+            <th>9:30-10:15</th>
+            <th>10:15-11:00</th>
+            <th>11:00-11:45</th>
+            <th>11:45-1:00</th>
+            <th>1:00-1:45</th>
+            <th>1:45-2:30</th>
+        </tr>
+        <tr>
+            <td class="day">Monday</td>
+            <td colspan="2" class="blue">101</td>
+            <td colspan="2" class="red">English</td>
+            <td class="lunch">lunch</td>
+            <td colspan="2" class="brown">Maths</td>
+            <td class="purple">Myanmar</td>
+        </tr>
+        <tr>
+            <td class="day">Tuesday</td>
+            <td rowspan="2" class="blue">102</td>
+            <td colspan="2" class="brown">Maths</td>
+            <td class="purple">Myanmar</td>
+            <td class="lunch">lunch</td>
+            <td colspan="2" class="blue">103</td>
+            <td class="blue">104</td>
+        </tr>
+        <tr>
+            <td class="day">Wednesday</td>
+            <td class="red">English</td>
+            <td colspan="2" class="blue">101</td>
+            <td class="lunch">lunch</td>
+            <td colspan="2" class="blue">104</td>
+            <td class="red">English</td>
+        </tr>
+        <tr>
+            <td class="day">Thursday</td>
+            <td rowspan="2" class="purple">Myanmar</td>
+            <td colspan="2" class="blue">103</td>
+            <td class="blue">Lab</td>
+            <td class="lunch">lunch</td>
+            <td colspan="2" class="blue">102</td>
+            <td class="red">English</td>
+        </tr>
+        <tr>
+            <td class="day">Friday</td>
+            <td class="blue">104</td>
+            <td colspan="2" class="blue">Lab</td>
+            <td class="lunch">lunch</td>
+            <td colspan="2" class="blue">101</td>
+            <td class="blue">103</td>
+        </tr>
+    </table>
+
+    <ul class="legend">
+        <li>101 - Introduction to Computer System (Daw Myo Myo)</li>
+        <li>102 - Digital (Daw Nilar)</li>
+        <li>103 - Information Systems (U Naing Win)</li>
+        <li>104 - Computer Programming (U Mg Mg)</li>
+        <li>Myanmar (Daw Win Win)</li>
+        <li>English (Daw Soe Soe)</li>
+        <li>Maths (Daw Ei Mon)</li>
+    </ul>
+</div>
+<a href="list_assignment.html">Back to First Page</a>
+</body>
+</html>
